@@ -2,8 +2,7 @@
 
 Set up your machine for Apex development: Git, the Salesforce CLI, VS Code, and its
 Salesforce extensions. Do this **before Week 3 Tuesday's lecture**. It takes about 35
-minutes, most of it waiting for downloads. When you're done, continue with
-[Connect VS Code to Your Org](CONNECT_VSCODE_TO_ORG.md).
+minutes, most of it waiting for downloads. 
 
 ## What you're installing, and why
 
