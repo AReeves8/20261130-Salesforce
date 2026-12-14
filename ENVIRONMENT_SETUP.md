@@ -205,14 +205,6 @@ personal access token into a file or commit it.**
 
 ---
 
-## Next: connect VS Code to your org
-
-Everything is installed. Continue with
-[Connect VS Code to Your Org](CONNECT_VSCODE_TO_ORG.md) to create a project, authorize
-your org, and run your first Apex.
-
----
-
 ## Troubleshooting
 
 | Symptom | Fix |
