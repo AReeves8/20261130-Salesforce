@@ -1,0 +1,3 @@
+
+SELECT Name, Property_Type__c, Market_Rent__c
+FROM Property__c
